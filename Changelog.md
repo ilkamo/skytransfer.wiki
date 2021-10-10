@@ -5,6 +5,6 @@
 * User account with MySky managed in Redux.
 * Bucket keys managed in Redux state.
 * **[Breaking change]** File data structures reflect SkyStandards.
-* Redirect SkyTransfer v1 links to the legacy version to be backward compatible and don't lose access to previously uploaded files.
+* Redirect old SkyTransfer links to the legacy version so users don't lose access to previously uploaded files.
 * Webpack.
 * New design.
