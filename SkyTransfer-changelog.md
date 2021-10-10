@@ -1,6 +1,6 @@
 ### Changelog
 
-[2.0.0]
+# v2.0.0
 * Buckets for managing content like never before.
 * [Breaking change] New file encryption with **xchacha20poly1305**.
 * User account with MySky managed in Redux.
