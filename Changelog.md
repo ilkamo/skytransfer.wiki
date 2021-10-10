@@ -2,8 +2,8 @@
 * Buckets for managing content like never before.
 * Buckets information: name and description (can be edited).
 * **[Breaking change]** New file encryption with **xchacha20poly1305**.
-* User account with MySky managed in Redux.
-* Bucket keys managed in Redux state.
+* User account with MySky managed in Redux state.
+* Bucket keys managed in Redux state (no need for reloading the page during bucket switch).
 * **[Breaking change]** File data structures reflect SkyStandards.
 * Redirect old SkyTransfer links to the legacy version so users don't lose access to previously uploaded files.
 * Webpack.
