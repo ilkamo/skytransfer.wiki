@@ -1,3 +1,7 @@
+# v2.0.1
+* Once you are logged with a MySky account, buckets can be pinned/unpinned from shared links.
+* Bugfix: [MySky bucket edited without MySky session](https://github.com/kamy22/skytransfer/issues/115).
+
 # v2.0.0
 * Buckets for managing content like never before.
 * Buckets information: name and description (can be edited).
