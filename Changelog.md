@@ -2,6 +2,7 @@
 * Once you are logged with a MySky account, buckets can be pinned/unpinned from shared links.
 * Share button moved from the header to the bucket.
 * Share button is rendered also for read-only links.
+* Share bucket modal displays bucket link in a separate textarea.
 * Bugfix: [MySky bucket edited without MySky session](https://github.com/kamy22/skytransfer/issues/115).
 
 # v2.0.0
