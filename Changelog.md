@@ -1,3 +1,13 @@
+# v2.0.3
+* Support for large files with web workers and ReadableStreams.
+* Tus client without skynet-js.
+
+# v2.0.2
+* Introduced web workers for encryption and decryption.
+* Changed default encryption size to Xchacha20poly1305_256MB.
+* Refactoring and fallback if there is no webworker.
+* Messages with a unique key.
+
 # v2.0.1
 * Once you are logged with a MySky account, buckets can be pinned/unpinned from shared links.
 * Share button moved from the header to the bucket.
